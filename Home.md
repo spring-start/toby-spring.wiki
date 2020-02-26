@@ -10,7 +10,7 @@ https://search.daum.net/search?w=bookpage&bookId=838115&q=토비의+스프링+3.
 # 스터디 일정
 『토비의 스프링 3.1 Vol. 1 스프링의 이해와 원리』
 * 1장 [오브젝트와 의존관계](https://github.com/spring-start/toby-spring/wiki/1.-오브젝트와-의존관계) - 2/4 mark.son
-* 2장 테스트 - 2/11 leo.me
+* 2장 [테스트](https://github.com/spring-start/toby-spring/wiki/2.-%ED%85%8C%EC%8A%A4%ED%8A%B8) - 2/11 leo.me
 * 3장 템플릿 - 2/18 django.franco
 * 4장 [예외](https://github.com/spring-start/toby-spring/wiki/4.-%EC%98%88%EC%99%B8) - 2/25 mark.son
 * 5장 서비스 추상화 - 3/3
