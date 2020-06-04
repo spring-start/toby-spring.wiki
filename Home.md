@@ -13,9 +13,9 @@ https://search.daum.net/search?w=bookpage&bookId=838115&q=토비의+스프링+3.
 * 2장 [테스트](https://github.com/spring-start/toby-spring/wiki/2.-%ED%85%8C%EC%8A%A4%ED%8A%B8) - 2/11 leo.me
 * 3장 [템플릿](https://github.com/spring-start/toby-spring/wiki/3.-%ED%85%9C%ED%94%8C%EB%A6%BF) - 2/18 django.franco
 * 4장 [예외](https://github.com/spring-start/toby-spring/wiki/4.-%EC%98%88%EC%99%B8) - 2/25 mark.son
-* 5장 [서비스 추상화](https://github.com/spring-start/toby-spring/wiki/5.-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%B6%94%EC%83%81%ED%99%94) - 5/19
-* 6장 [AOP Part1](https://github.com/spring-start/toby-spring/wiki/6.-AOP-part1) - 5/26
-* 6장 [AOP Part2](https://github.com/spring-start/toby-spring/wiki/7.-AOP---Part2) - 6/5
+* 5장 [서비스 추상화](https://github.com/spring-start/toby-spring/wiki/5.-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%B6%94%EC%83%81%ED%99%94) - 5/19 leo.me
+* 6장 [AOP Part1](https://github.com/spring-start/toby-spring/wiki/6.-AOP-part1) - 5/26 django.franco
+* 6장 [AOP Part2](https://github.com/spring-start/toby-spring/wiki/7.-AOP---Part2) - 6/5 mark.son
 * 7장 스프링 핵심 기술의 응용 Part1 - 
 * 7장 스프링 핵심 기술의 응용 Part2 - 
 * 8장 스프링이란 무엇인가? - 
