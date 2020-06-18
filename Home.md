@@ -16,8 +16,8 @@ https://search.daum.net/search?w=bookpage&bookId=838115&q=토비의+스프링+3.
 * 5장 [서비스 추상화](https://github.com/spring-start/toby-spring/wiki/5.-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%B6%94%EC%83%81%ED%99%94) - 5/19 leo.me
 * 6장 [AOP Part1](https://github.com/spring-start/toby-spring/wiki/6.-AOP-part1) - 5/26 django.franco
 * 6장 [AOP Part2](https://github.com/spring-start/toby-spring/wiki/7.-AOP---Part2) - 6/5 mark.son
-* 7장 스프링 핵심 기술의 응용 Part1 - 
-* 7장 스프링 핵심 기술의 응용 Part2 - 
+* 7장 [스프링 핵심 기술의 응용 Part1](https://github.com/spring-start/toby-spring/wiki/8.-스프링-핵심-기술의-응용-Part1) - leo.me
+* 7장 [스프링 핵심 기술의 응용 Part2](https://github.com/spring-start/toby-spring/wiki/9.-스프링-핵심-기술의-응용-Part2) - django.franco 
 * 8장 스프링이란 무엇인가? - 
 * 9장 스프링 프로젝트 시작하기 - 
 * 부록 A 스프링 모듈
